@@ -244,11 +244,11 @@ scrapy crawl books
 
 **Salida esperada**:
 ```
-[INFO] Skipping duplicate book: A Light in the Attic (UPC: a897fe39b1053632)
-[INFO] Pipeline statistics:
-[INFO]   - Items processed: 60
-[INFO]   - Items saved: 0
-[INFO]   - Duplicates skipped: 60
+[INFO] Omitiendo libro duplicado: Una luz en el ático (UPC: a897fe39b1053632)
+[INFO] Estadísticas del proceso:
+[INFO] - Artículos procesados: 60
+[INFO] - Artículos guardados: 0
+[INFO] - Duplicados omitidos: 60
 ```
 
 ## 🔍 Logging
